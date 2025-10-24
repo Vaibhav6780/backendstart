@@ -1,0 +1,16 @@
+{
+  "name": "proffbackend-1",
+  "version": "1.0.0",
+  "description": "backend check",
+  "license": "ISC",
+  "author": "Vaibhav Sharma",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "star"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
